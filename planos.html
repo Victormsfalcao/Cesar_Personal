@@ -2,20 +2,21 @@
 <html lang="en">
 
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>César Souza Personal Trainer</title>
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-   <link rel="stylesheet" href="./styles/header.css">
-   <link rel="stylesheet" href="./styles/footer.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>César Souza Personal Trainer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/header.css">
+    <link rel="stylesheet" href="./styles/footer.css">
+    <link rel="stylesheet" href="styles/planos.css">
 </head>
 
 <body>
-      <header>
-          <nav class="nav">
+    <header>
+        <nav class="nav">
 
             <img src="img/thislogotm 1.png" alt="César Souza Logo" class="logo">
 
@@ -32,224 +33,96 @@
                 <ul class="nav-end">
                     <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
                     <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
-                    <li><a href="#" aria-label="Telefone"><i class="fa-solid fa-phone"></i></a></li>            <button class="button"><a href="#">Fale comigo</a></button>
+                    <li><a href="#" aria-label="Telefone"><i class="fa-solid fa-phone"></i></a></li> <button
+                        class="button"><a href="#">Fale comigo</a></button>
                 </ul>
-                
+
             </div>
 
 
         </nav>
     </header>
-    
-<!---CONTEUDO DA PAGINA-->    
-    
-      <!-- Seção Principal -->
-        <section class="principal-planos">
-            <div class="container">
-                <h1>Nossos Planos</h1>
-                <p>Escolha o plano ideal para sua jornada fitness</p>
+
+    <!---CONTEUDO DA PAGINA-->
+
+    <!-- Seção Principal -->
+    <section class="principal-planos">
+        <div class="container">
+            <h1>O SEU <span>FOCO</span> É O SEU <span>RESULTADO!</span></h1>
+            <h1>COMECE PELA ESTRATÉGIA.</h1>
+        </div>
+    </section>
+
+    <!-- Planos -->
+    <section class="planos">
+        <div class="container">
+            <div class="grid-planos">
+                <!-- Plano Mensal -->
+                <article class="card-plano">
+                    <h3>Plano Focus ON</h3>
+                    <p>(MENSAL)</p>
+                    <h1>R$ 120</h1>
+                    <p>(RENOVADO MENSALMENTE)</p>
+
+                    <div class="recursos-plano-mensal">
+                        <ul>
+                            <li>Teste de Metodologia otimizada</li>
+                            <li>Avaliação Inicial Estratégica: Mapeamento de Necessidades</li>
+                            <li>Plano de Ação Personalizado para o Mês.</li>
+                            <li>Acesso ao App exclusivo de acompanhamento.</li>
+                            <li>1 Mês (Flexível)</li>
+                        </ul>
+                        <button class="contrato-mensal">Contratar</button>
+                    </div>
+                </article>
+
+                <!-- Plano Semestral -->
+                <article class="card-plano">
+                    <h3>Plano FOCUS Master</h3>
+                    <p>(Semestral)</p>
+                    <h1>R$ 660</h1>
+                    <p>(RENOVADO SEMESTRALMENTE)</p>
+
+                    <div class="recursos-plano-semestral">
+                        <ul>
+                            <li>Aceleração e Consistência</li>
+                            <li>Revisão trimestral de perfomance e Evolução</li>
+                            <li>Treinamento Estratégico (Atualizado a cada 30 dias).</li>
+                            <li>Vantagens anteriores + Camisa exclusiva [Cesar Vasconcelos Team Total Focus-Atleta]</li>
+                            <li>6 Meses (Comprometimento)</li>
+                            <li>1 Sessão Extra de ajuste de técnica com o especialista. </li>
+                        </ul>
+                        <button class="contrato-semestral">Contratar</button>
+
+                    </div>
+                </article>
+
+                <!-- Plano Anual -->
+                <article class="card-plano">
+                    <h3>Plano Total Focus</h3>
+                    <p>(Anual)</p>
+                    <h1>R$ 1320</h1>
+                    <p>(Economia de até 40% e máximo valor agregado)</p>
+
+                    <div class="recursos-plano-anual">
+                        <ul>
+                            <li>Otimização de vida e Performance</li>
+                            <li>Analise mensal de performance, técnica e otimização de carga</li>
+                            <li>Treinamento com Estratégia de elite.</li>
+                            <li>Vantagens anteriores + Garrafa térmica personalizada de Elite</li>
+                            <li>12 Meses (Melhor custo/beneficio)</li>
+                            <li>8 Aulas Extras de otimização + Acesso à comunidade Exclusiva</li>
+                        </ul>
+                    </div>
+                    <button class="contrato-anual">Contratar</button>
+
+                </article>
             </div>
-        </section>
+        </div>
+    </section>
+  </main>
 
-        <!-- Planos -->
-        <section class="planos">
-            <div class="container">
-                <div class="grid-planos">
-                    <!-- Plano Mensal -->
-                    <article class="card-plano">
-                        <header class="cabecalho-plano">
-                            <h3>Plano Mensal</h3>
-                            <div class="preco-plano">
-                                <span class="moeda">R$</span>
-                                <span class="valor">150</span>
-                                <span class="periodo">/mês</span>
-                            </div>
-                        </header>
-                        <div class="recursos-plano">
-                            <ul>
-                                <li>Recurso 1</li>
-                                <li>Recurso 2</li>
-                                <li>Recurso 3</li>
-                                <li>Recurso 4</li>
-                                <li>Recurso 5</li>
-                                <li>Recurso 6</li>
-                            </ul>
-                        </div>
-                    </article>
 
-                    <!-- Plano Trimestral -->
-                    <article class="card-plano">
-                        <header class="cabecalho-plano">
-                            <h3>Plano Trimestral</h3>
-                            <div class="preco-plano">
-                                <span class="moeda">R$</span>
-                                <span class="valor">120</span>
-                                <span class="periodo">/mês</span>
-                            </div>
-                            <p class="economia-plano">Economia 1</p>
-                        </header>
-                        <div class="recursos-plano">
-                            <ul>
-                                <li>Recurso 1</li>
-                                <li>Recurso 2</li>
-                                <li>Recurso 3</li>
-                                <li>Recurso 4</li>
-                                <li>Recurso 5</li>
-                                <li>Recurso 6</li>
-                                <li>Recurso 7</li>
-                                <li>Recurso 8</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <!-- Plano Anual -->
-                    <article class="card-plano">
-                        <header class="cabecalho-plano">
-                            <h3>Plano Anual</h3>
-                            <div class="preco-plano">
-                                <span class="moeda">R$</span>
-                                <span class="valor">100</span>
-                                <span class="periodo">/mês</span>
-                            </div>
-                            <p class="economia-plano">Economia 2</p>
-                        </header>
-                        <div class="recursos-plano">
-                            <ul>
-                                <li>Recurso 1</li>
-                                <li>Recurso 2</li>
-                                <li>Recurso 3</li>
-                                <li>Recurso 4</li>
-                                <li>Recurso 5</li>
-                                <li>Recurso 6</li>
-                                <li>Recurso 7</li>
-                                <li>Recurso 8</li>
-                                <li>Recurso 9</li>
-                                <li>Recurso 10</li>
-                                <li>Recurso 11</li>
-                            </ul>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Call to Action -->
-        <section class="cta-section">
-            <div class="container">
-                <div class="cta-content">
-                    <h2>Pronto para começar sua transformação?</h2>
-                    <p>Escolha o plano ideal e comece sua jornada fitness hoje mesmo!</p>
-                    <a href="matricula.html" class="cta-button">Matricule-se agora</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Benefícios Gerais -->
-        <section class="benefits">
-            <div class="container">
-                <h2>Por que escolher nossos planos?</h2>
-                <div class="benefits-grid">
-                    <div class="benefit-item">
-                        <h3>Benefício 1</h3>
-                        <p>Descrição 1</p>
-                    </div>
-                    <div class="benefit-item">
-                        <h3>Benefício 2</h3>
-                        <p>Descrição 2</p>
-                    </div>
-                    <div class="benefit-item">
-                        <h3>Benefício 3</h3>
-                        <p>Descrição 3</p>
-                    </div>
-                    <div class="benefit-item">
-                        <h3>Benefício 4</h3>
-                        <p>Descrição 4</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ -->
-        <section class="faq">
-            <header class="container">
-                <h2>Perguntas Frequentes</h2>
-            </header>
-            <div class="accordion">
-                <details class="faq-item">
-                    <summary class="faq-question">
-                        <h3>Pergunta 1</h3>
-                        <span class="accordion-icon">⌄</span>
-                    </summary>
-                    <div class="faq-answer">
-                        <p>Resposta 1</p>
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary class="faq-question">
-                        <h3>Pergunta 2</h3>
-                        <span class="accordion-icon">⌄</span>
-                    </summary>
-                    <div class="faq-answer">
-                        <p>Resposta 2</p>
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary class="faq-question">
-                        <h3>Pergunta 3</h3>
-                        <span class="accordion-icon">⌄</span>
-                    </summary>
-                    <div class="faq-answer">
-                        <p>Resposta 3</p>
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary class="faq-question">
-                        <h3>Pergunta 4</h3>
-                        <span class="accordion-icon">⌄</span>
-                    </summary>
-                    <div class="faq-answer">
-                        <p>Resposta 4</p>
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary class="faq-question">
-                        <h3>Pergunta 5</h3>
-                        <span class="accordion-icon">⌄</span>
-                    </summary>
-                    <div class="faq-answer">
-                        <p>Resposta 5</p>
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary class="faq-question">
-                        <h3>Pergunta 6</h3>
-                        <span class="accordion-icon">⌄</span>
-                    </summary>
-                    <div class="faq-answer">
-                        <p>Resposta 6</p>
-                    </div>
-                </details>
-            </div>
-        </section>
-
-        <!-- Call to Action -->
-        <section class="cta-section">
-            <div class="container">
-                <div class="cta-content">
-                    <h2>Pronto para começar sua transformação?</h2>
-                    <p>Escolha o plano que melhor se adapta ao seu estilo de vida e dê o primeiro passo rumo aos seus objetivos</p>
-                    <a href="matricula.html" class="cta-button">Matricule-se agora</a>
-                </div>
-            </div>
-        </section>
-    </main>
-    
-    
     <!----Aqui começa o footer-->
     <footer class="footer">
         <div class="footer-top">

@@ -1,0 +1,131 @@
+.planos {
+  background-color: #000; 
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: "Space Grotesk", sans-serif;
+}
+.principal-planos{
+    text-align: center;
+}
+.principal-planos span{
+    color: #b57c3d; 
+}
+
+.planos h1 {
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 40px;
+}
+
+.planos h1 span {
+  color: #b57c3d; 
+}
+
+
+.grid-planos {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;  
+  gap: 25px;
+}
+
+
+.card-plano {
+  background: linear-gradient(180deg, #2e2e2e, #1a1a1a);
+  border-radius: 25px;
+  width: 280px;
+  padding: 30px 25px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-plano:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+}
+
+
+.card-plano h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.card-plano p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.card-plano h1 {
+  font-size: 36px;
+  color: #fff;
+  margin: 10px 0;
+}
+
+
+.card-plano ul {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.card-plano li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.card-plano button {
+  width: 100%;
+  background: #b57c3d;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.card-plano button:hover {
+  background: #94652f;
+}
+
+
+/* Plano Mensal (cinza escuro) */
+.recursos-plano-mensal {
+  color: #fff;
+}
+
+/* Plano Semestral (intermediário com borda dourada) */
+.recursos-plano-semestral {
+  border: 2px solid #b57c3d;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+/* Plano Anual (laranja / destaque) */
+.recursos-plano-anual {
+  background: linear-gradient(180deg, #ff8a00, #cc5a00);
+  border-radius: 20px;
+  color: #fff;
+  padding: 15px;
+}
+
+.contrato-anual {
+  background: #000;
+  border: 2px solid #fff;
+  transition: 0.3s;
+}
+
+.contrato-anual:hover {
+  background: #fff;
+  color: #000;
+}
