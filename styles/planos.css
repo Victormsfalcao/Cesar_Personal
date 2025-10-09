@@ -1,15 +1,26 @@
+*{
+
+  outline: 1px solid red !important;
+
+}
+li{
+  list-style: none;
+}
+
 .planos {
-  background-color: #000; 
+  background-color: #000;
   color: #fff;
   padding: 80px 20px;
   text-align: center;
-  font-family: "Space Grotesk", sans-serif;
+  font-family: "Space Grotesk";
 }
-.principal-planos{
-    text-align: center;
+
+.principal-planos {
+  text-align: center;
 }
-.principal-planos span{
-    color: #b57c3d; 
+
+.principal-planos span {
+  color: #FF5D18;
 }
 
 .planos h1 {
@@ -19,7 +30,7 @@
 }
 
 .planos h1 span {
-  color: #b57c3d; 
+  color: #b57c3d;
 }
 
 
@@ -27,13 +38,65 @@
   display: flex;
   justify-content: center;
   align-items: stretch;
-  flex-wrap: wrap;  
+  flex-wrap: wrap;
   gap: 25px;
 }
 
 
-.card-plano {
-  background: linear-gradient(180deg, #2e2e2e, #1a1a1a);
+.card-plano-mensal {
+  background: #CEC3C0;
+  background: linear-gradient(180deg, rgba(206, 195, 192, 1) 0%, rgba(76, 76, 76, 1) 50%);
+ border-radius: 25px;
+  width: 280px;
+  padding: 30px 25px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: white;
+}
+
+.card-plano-mensal p{
+  margin-top: -35px;
+}
+
+.card-plano-mensal:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+}
+
+.card-plano-mensal h1{
+  color: black;
+}
+
+.card-plano-mensal li {
+  list-style: none;
+  margin-bottom: 24px;
+  
+}
+
+.renovacao {
+  margin-top: -25px;
+  margin-bottom: 15px;
+}
+
+.card-plano-mensal button {
+  color: white;
+  background-color: black;
+  width: 230px;
+  height: 62px;
+  margin-right: 80px;
+  border-radius: 20px;
+
+}
+
+.card-plano-mensal span {
+  color: #FF5D18;
+}
+
+.card-plano-semestral {
+  background: #FFFDF3;
   border-radius: 25px;
   width: 280px;
   padding: 30px 25px;
@@ -42,90 +105,89 @@
   flex-direction: column;
   justify-content: space-between;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: black;
 }
 
-.card-plano:hover {
+.card-plano-semestral:hover {
   transform: translateY(-10px);
   box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
 }
 
+.card-plano-semestral h1 {
+  color: black;
+  margin-top: 5px;
+  font-size: 32px;
 
-.card-plano h3 {
-  font-size: 20px;
-  margin-bottom: 8px;
-  color: #fff;
+  margin-bottom: 40px;
 }
 
-.card-plano p {
-  font-size: 14px;
-  color: #ccc;
-  margin-bottom: 10px;
-}
-
-.card-plano h1 {
-  font-size: 36px;
-  color: #fff;
-  margin: 10px 0;
-}
-
-
-.card-plano ul {
-  text-align: left;
+.card-plano-semestral li {
   list-style: none;
-  padding: 0;
-  margin: 20px 0;
+  margin-bottom: 15px;
 }
 
-.card-plano li {
-  margin-bottom: 10px;
-  font-size: 14px;
-  line-height: 1.4;
+.renovacao {
+  margin-top: -25px;
+  margin-bottom: 15px;
 }
 
-.card-plano button {
-  width: 100%;
-  background: #b57c3d;
-  color: #fff;
-  border: none;
-  padding: 12px;
-  border-radius: 10px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: background 0.3s ease;
-}
-
-.card-plano button:hover {
-  background: #94652f;
-}
-
-
-/* Plano Mensal (cinza escuro) */
-.recursos-plano-mensal {
-  color: #fff;
-}
-
-/* Plano Semestral (intermediário com borda dourada) */
-.recursos-plano-semestral {
-  border: 2px solid #b57c3d;
-  border-radius: 15px;
-  padding: 10px;
-}
-
-/* Plano Anual (laranja / destaque) */
-.recursos-plano-anual {
-  background: linear-gradient(180deg, #ff8a00, #cc5a00);
+.card-plano-semestral button {
+  color: white;
+  background-color: black;
+  width: 230px;
+  height: 62px;
+  margin-right: 80px;
   border-radius: 20px;
-  color: #fff;
-  padding: 15px;
+
 }
 
-.contrato-anual {
-  background: #000;
-  border: 2px solid #fff;
-  transition: 0.3s;
+
+
+.card-plano-anual {
+  background: #FF5D18;
+  background: linear-gradient(180deg, rgba(255, 93, 24, 1) 0%, rgba(227, 132, 24, 1) 50%);
+  border-radius: 25px;
+  width: 280px;
+  padding: 30px 25px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: black;
+
+
 }
 
-.contrato-anual:hover {
-  background: #fff;
-  color: #000;
+.card-plano-anual:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+}
+
+.card-plano-anual h1 {
+  color: black;
+  margin-top: 5px;
+  font-size: 32px;
+
+  margin-bottom: 40px;
+}
+
+.card-plano-anual li {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.renovacao {
+  margin-top: -25px;
+  margin-bottom: 15px;
+}
+
+.card-plano-anual button {
+  color: white;
+  background-color: black;
+  width: 230px;
+  height: 62px;
+  margin-right: 80px;
+  border-radius: 20px;
+
 }
