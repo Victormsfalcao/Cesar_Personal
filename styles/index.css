@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.intro-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 55px;
+    max-width: 100%;
+    height: calc(100vh - 120px);
+    background-image: url("../img/Gym.jpg");
+    background-size: cover;
+}
+
+.intro-content h1{
+    font-family: "Space Grotesk", Arial;
+    font-size: 64px;
+    font-weight: 700;
+    font-style: bold;
+    line-height: 1.1;
+    margin-bottom: 20px;
+
+}
+
+.intro-content span{
+    color: #ff5d18;
+}
+
+.intro-content p{
+    font-family: "Roboto", Arial;
+    font-size: 20px;
+    font-weight: 700;
+    font-weight: bold;
+    margin-bottom: 20px;
+
+}
+
+.intro-buttons{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.btn-primary{
+    background-color: #ff5d18;
+    border-radius: 7px;
+    border: 20px none;
+    padding: 10px 40px;
+    text-decoration: none;
+    font-family: "Space Grotesk", Arial;
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.btn-secondary{
+    background-color: #6e6a6a2d;
+    text-decoration: none;
+    border-radius: 7px;
+    border: none;
+    padding: 10px 40px;
+    color: #ff5d18;
+    font-size: 20px;
+    font-family: "Space Grotesk", Arial;
+}
+
+.intro-img{
+    width: 500px;
+    
+}
+.hero-container {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  margin: 40px auto 0 auto;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  background: #fff;
+  padding: 32px 0;
+}
+
+.hero-banner {
+  display: flex;
+  width: 300%;
+  height: 420px;
+  transition: margin-left 0.8s;
+}
+
+.bg-slide {
+  flex: 0 0 33.33%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 420px;
+}
+
+.hero-banner img {
+  width: 240px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+  background: #eee;
+}
+
+.banner-nav {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+}
+
+.banner-control {
+  width: 48px;
+  height: 8px;
+  background: #ff5d18;
+  opacity: .5;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: opacity 0.3s;
+}
+
+.banner-control:hover {
+  opacity: 1;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+#bg1:checked ~ .hero-banner {
+  margin-left: 0;
+}
+#bg2:checked ~ .hero-banner {
+  margin-left: -33.33%;
+}
+#bg3:checked ~ .hero-banner {
+  margin-left: -66.66%;
+}
+
+@media (max-width: 700px) {
+  .hero-container {
+    max-width: 98vw;
+    padding: 12px 0;
+  }
+  .hero-banner {
+    height: 260px;
+  }
+  .bg-slide, .hero-banner img {
+    height: 220px;
+    width: 140px;
+  }
+}

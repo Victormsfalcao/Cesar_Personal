@@ -9,12 +9,15 @@
    <link rel="preconnect" href="https://fonts.googleapis.com">
    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
    <link rel="stylesheet" href="./styles/header.css">
    <link rel="stylesheet" href="./styles/footer.css">
+   <link rel="stylesheet" href="styles/index.css">
 </head>
 
 <body>
-      <header>
           <nav class="nav">
 
             <img src="img/thislogotm 1.png" alt="César Souza Logo" class="logo">
@@ -39,12 +42,266 @@
 
 
         </nav>
-    </header>
     
 <!---CONTEUDO DA PAGINA-->    
+    <main>
+        <section class="intro">
+            <div class="container">
+                <article class="intro-content">
+                    <header class="intro-text">
+                        <h1 class="intro-title">TRANSFORME SEU<br> <span class="highlight">CORPO.</span><br>ELEVE SUA <span class="highlight">VIDA.</span></h1>
+                        <p class="intro-subtitle">Saúde, estética e autoestima: Nós unimos tudo isso em um método que já<br> impactou milhares de pessoas. E agora, pode transformar você.</p>
+                        <nav class="intro-buttons">
+                            <a href="#" class="btn-primary">FALE COMIGO</a>
+                            <a href="planos.html" class="btn-secondary">MEUS PLANOS</a>
+                        </nav>
+                    </header>
+                    <figure class="intro-image">
+                        <img src="img/img-home.png" alt="César Souza Personal Trainer" class="intro-img">
+                    </figure>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção de Carrossel de Depoimentos -->
+        <div class="hero-container">
+  <input type="radio" name="bg-slide" id="bg1" checked>
+  <input type="radio" name="bg-slide" id="bg2">
+  <input type="radio" name="bg-slide" id="bg3">
+  <div class="hero-banner">
+    <div class="bg-slide"><img src="img/img-carrossel1.jpg" alt="Depoimento 1"></div>
+    <div class="bg-slide"><img src="img/img-carrossel2.jpg" alt="Depoimento 2"></div>
+    <div class="bg-slide"><img src="img/img-carrossel3.jpg" alt="Depoimento 3"></div>
+  </div>
+  <nav class="banner-nav">
+    <label for="bg1" class="banner-control"></label>
+    <label for="bg2" class="banner-control"></label>
+    <label for="bg3" class="banner-control"></label>
+  </nav>
+</div>
     
-    
-    
+  </div>
+       
+       
+       
+       
+        <section class="carrossel-depoimentos" aria-label="Depoimentos de clientes">
+            <div class="container">
+                <section class="carousel-container">
+                    <button class="carousel-arrow carousel-prev" aria-label="Slide anterior">‹</button>
+                    <button class="carousel-arrow carousel-next" aria-label="Próximo slide">›</button>
+                    <ul class="carousel-slides" role="list">
+                        <li class="carousel-slide active">
+                            <img src="img/img-carrossel1.jpeg" alt="Cliente 1" class="carousel-img">
+                            <figcaption class="carousel-overlay">
+                                <blockquote class="depoimento-content">
+                                    <p class="depoimento-text">"Eu já tinha tentado de tudo e nunca via diferença. Com o acompanhamento do César, em poucas semanas comecei a ver resultado e hoje treino com prazer! Incríveis!"</p>
+                                </blockquote>
+                            </figcaption>
+                        </li>
+                        <li class="carousel-slide">
+                            <img src="img/img-carrossel2.jpeg" alt="Cliente 2" class="carousel-img">
+                            <figcaption class="carousel-overlay">
+                                <blockquote class="depoimento-content">
+                                    <p class="depoimento-text">"Antes eu vivia cansado e sem motivação. Agora tenho energia o dia todo e me sinto mais confiante. A metodologia é simples, mas transforma de verdade. Motivada, superando limites!"</p>
+                                </blockquote>
+                            </figcaption>
+                        </li>
+                        <li class="carousel-slide">
+                            <img src="img/img-carrossel3.jpeg" alt="Cliente 3" class="carousel-img">
+                            <figcaption class="carousel-overlay">
+                                <blockquote class="depoimento-content">
+                                    <p class="depoimento-text">"Não sei se meu corpo mudou, mas minha energia e forma de cuidar de mim é o melhor investimento."</p>
+                                </blockquote>
+                            </figcaption>
+                        </li>
+                        <li class="carousel-slide">
+                            <img src="img/img-carrossel4.jpeg" alt="Cliente 4" class="carousel-img">
+                            <figcaption class="carousel-overlay">
+                                <blockquote class="depoimento-content">
+                                    <p class="depoimento-text">"O acompanhamento do César mudou completamente minha vida. Hoje me sinto mais forte, confiante e feliz com meu corpo."</p>
+                                </blockquote>
+                            </figcaption>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </section>
+
+        <!-- Planos de Preços -->
+        <section id="planos" class="preco">
+            <div class="container">
+                <article class="preco-content">
+                    <figure class="preco-image">
+                        <img src="img/img-hometreino.png" alt="César Souza Personal Trainer" class="preco-img">
+                    </figure>
+                    <article class="preco-card featured">
+                        <span class="plano-badge">Mais popular</span>
+                        <header>
+                            <h3 class="plano-name">Plano Foco Total</h3>
+                            <p class="plano-preco">
+                                <span class="currency">R$</span>
+                                <span class="amount">1320</span>
+                            </p>
+                        </header>
+                        <ul class="plano-recursos">
+                            <li>Otimização de vida e Performance</li>
+                            <li>Análise mensal de performance, técnica e otimização de carga</li>
+                            <li>Treinamento com Estratégia de elite.</li>
+                            <li>Garrafa térmica personalizada de Elite</li>
+                            <li>12 Meses (Melhor custo/benefício)</li>
+                            <li>8 Aulas Extras de otimização</li>
+                            <li>Acesso à comunidade Exclusiva</li>
+                            <li>O compromisso que garante a sua evolução de Elite!</li>
+                        </ul>
+                        <footer>
+                            <a href="planos.html" class="plano-button">Ver Planos</a>
+                        </footer>
+                    </article>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção de Depoimentos de Alunos -->
+        <section class="depoimentos">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title">O QUE DIZEM NOSSOS ALUNOS</h2>
+                    <p class="section-subtitle">Depoimentos reais de quem transformou sua vida</p>
+                </header>
+                <div class="depoimentos-grid" role="list">
+                    <article class="depoimento-card" role="listitem">
+                        <span class="quote-icon" aria-hidden="true">
+                            <i class="fa-solid fa-quote-right"></i>
+                        </span>
+                        <blockquote class="depoimento-text">"Eu tentei de tudo, mas só com esse acompanhamento entendi o que meu corpo precisava. Em 4 meses, recuperei minha autoestima e hoje tenho prazer em me olhar no espelho."</blockquote>
+                        <footer class="depoimento-author">
+                            <span class="author-avatar" aria-hidden="true">PA</span>
+                            <address class="author-info">
+                                <h4 class="author-name">Patricia Aguiar</h4>
+                                <p class="author-age">32 anos</p>
+                            </address>
+                        </footer>
+                    </article>
+                    <article class="depoimento-card" role="listitem">
+                        <span class="quote-icon" aria-hidden="true">
+                            <i class="fa-solid fa-quote-right"></i>
+                        </span>
+                        <blockquote class="depoimento-text">"Não é só sobre estética. Hoje, durmo melhor, me alimento bem e treino com foco. O acompanhamento fez TODA a diferença."</blockquote>
+                        <footer class="depoimento-author">
+                            <span class="author-avatar" aria-hidden="true">JL</span>
+                            <address class="author-info">
+                                <h4 class="author-name">João Luiz</h4>
+                                <p class="author-age">29 anos</p>
+                            </address>
+                        </footer>
+                    </article>
+                    <article class="depoimento-card" role="listitem">
+                        <span class="quote-icon" aria-hidden="true">
+                            <i class="fa-solid fa-quote-right"></i>
+                        </span>
+                        <blockquote class="depoimento-text">"Achava que academia não era pra mim. Hoje eu sou a prova viva de que qualquer um pode mudar com o apoio certo."</blockquote>
+                        <footer class="depoimento-author">
+                            <span class="author-avatar" aria-hidden="true">CA</span>
+                            <address class="author-info">
+                                <h4 class="author-name">Carla Araújo</h4>
+                                <p class="author-age">27 anos</p>
+                            </address>
+                        </footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Estatísticas -->
+        <section class="estatisticas">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title">Transformações que Inspiram</h2>
+                    <p class="section-subtitle">Venha conhecer a história de quem já fez a diferença!</p>
+                    <h3 class="stats-subtitle">NÚMEROS QUE FALAM POR SI</h3>
+                </header>
+                <div class="estatisticas-grid" role="list">
+                    <article class="estat-card" role="listitem">
+                        <span class="estat-icon" aria-hidden="true">
+                            <i class="fa-solid fa-user-group"></i>
+                        </span>
+                        <p class="estat-number">+500</p>
+                        <p class="estat-label">Alunos Ativos</p>
+                    </article>
+                    <article class="estat-card" role="listitem">
+                        <span class="estat-icon" aria-hidden="true">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </span>
+                        <p class="estat-number">+200</p>
+                        <p class="estat-label">Transformações Completas</p>
+                    </article>
+                    <article class="estat-card" role="listitem">
+                        <span class="estat-icon" aria-hidden="true">
+                            <i class="fa-solid fa-heart"></i>
+                        </span>
+                        <p class="estat-number">100%</p>
+                        <p class="estat-label">Dedicação para Cada Aluno</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Perguntas Frequentes -->
+        <section class="faq">
+            <div class="container">
+                <header>
+                    <h2 class="section-title">Perguntas Frequentes</h2>
+                </header>
+                <dl class="faq-list">
+                    <article class="faq-item">
+                        <dt class="faq-pergunta">
+                            <span>Os treinos são adaptados para iniciantes?</span>
+                            <span class="faq-arrow" aria-hidden="true">
+                            <i class="fa-solid fa-v"></i>
+                        </span>
+                        </dt>
+                        <dd class="faq-resposta">
+                            <p>Sim. Todo programa é feito de acordo com seu nível atual, respeitando limites e evoluindo com segurança.</p>
+                        </dd>
+                    </article>
+                    <article class="faq-item">
+                        <dt class="faq-pergunta">
+                            <span>Posso treinar em casa?</span>
+                            <span class="faq-arrow" aria-hidden="true">
+                            <i class="fa-solid fa-v"></i>
+                        </span>
+                        </dt>
+                        <dd class="faq-resposta">
+                            <p>Sim. Os treinos podem ser feitos em casa, com ou sem equipamentos.</p>
+                        </dd>
+                    </article>
+                    <article class="faq-item">
+                        <dt class="faq-pergunta">
+                            <span>O acompanhamento é individual?</span>
+                            <span class="faq-arrow" aria-hidden="true">
+                            <i class="fa-solid fa-v"></i>
+                        </span>
+                        </dt>
+                        <dd class="faq-resposta">
+                            <p>Sim, cada aluno tem plano e suporte exclusivos.</p>
+                        </dd>
+                    </article>
+                    <article class="faq-item">
+                        <dt class="faq-pergunta">
+                            <span>Em quanto tempo vejo resultados?</span>
+                            <span class="faq-arrow" aria-hidden="true">
+                            <i class="fa-solid fa-v"></i>
+                        </span>
+                        </dt>
+                        <dd class="faq-resposta">
+                            <p>Isso varia conforme o comprometimento, mas geralmente em 4 a 8 semanas já há mudanças perceptíveis</p>
+                        </dd>
+                    </article>
+                </dl>
+            </div>
+        </section>
+    </main>
     
     <!----Aqui começa o footer-->
     <footer class="footer">
