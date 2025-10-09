@@ -64,69 +64,47 @@
         </section>
 
         <!-- Seção de Carrossel de Depoimentos -->
-        <div class="hero-container">
-  <input type="radio" name="bg-slide" id="bg1" checked>
-  <input type="radio" name="bg-slide" id="bg2">
-  <input type="radio" name="bg-slide" id="bg3">
-  <div class="hero-banner">
-    <div class="bg-slide"><img src="img/img-carrossel1.jpg" alt="Depoimento 1"></div>
-    <div class="bg-slide"><img src="img/img-carrossel2.jpg" alt="Depoimento 2"></div>
-    <div class="bg-slide"><img src="img/img-carrossel3.jpg" alt="Depoimento 3"></div>
-  </div>
-  <nav class="banner-nav">
-    <label for="bg1" class="banner-control"></label>
-    <label for="bg2" class="banner-control"></label>
-    <label for="bg3" class="banner-control"></label>
-  </nav>
-</div>
-    
-  </div>
-       
-       
-       
-       
         <section class="carrossel-depoimentos" aria-label="Depoimentos de clientes">
             <div class="container">
-                <section class="carousel-container">
-                    <button class="carousel-arrow carousel-prev" aria-label="Slide anterior">‹</button>
-                    <button class="carousel-arrow carousel-next" aria-label="Próximo slide">›</button>
-                    <ul class="carousel-slides" role="list">
-                        <li class="carousel-slide active">
-                            <img src="img/img-carrossel1.jpeg" alt="Cliente 1" class="carousel-img">
-                            <figcaption class="carousel-overlay">
-                                <blockquote class="depoimento-content">
-                                    <p class="depoimento-text">"Eu já tinha tentado de tudo e nunca via diferença. Com o acompanhamento do César, em poucas semanas comecei a ver resultado e hoje treino com prazer! Incríveis!"</p>
+                <div class="slider-container">
+                    <input type="radio" name="slider" id="slide1" checked>
+                    <input type="radio" name="slider" id="slide2">
+                    <input type="radio" name="slider" id="slide3">
+                    
+                    <div class="slider-wrapper">
+                        <div class="slide">
+                            <img src="img/img-carrossel1.jpeg" alt="Cliente 1">
+                            <div class="slide-content">
+                                <blockquote>
+                                    <p>"Eu já tinha tentado de tudo e nunca via diferença. Com o acompanhamento do César, em poucas semanas comecei a ver resultado e hoje treino com prazer! Incríveis!"</p>
                                 </blockquote>
-                            </figcaption>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="img/img-carrossel2.jpeg" alt="Cliente 2" class="carousel-img">
-                            <figcaption class="carousel-overlay">
-                                <blockquote class="depoimento-content">
-                                    <p class="depoimento-text">"Antes eu vivia cansado e sem motivação. Agora tenho energia o dia todo e me sinto mais confiante. A metodologia é simples, mas transforma de verdade. Motivada, superando limites!"</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="img/img-carrossel2.jpeg" alt="Cliente 2">
+                            <div class="slide-content">
+                                <blockquote>
+                                    <p>"Antes eu vivia cansado e sem motivação. Agora tenho energia o dia todo e me sinto mais confiante. A metodologia é simples, mas transforma de verdade. Motivada, superando limites!"</p>
                                 </blockquote>
-                            </figcaption>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="img/img-carrossel3.jpeg" alt="Cliente 3" class="carousel-img">
-                            <figcaption class="carousel-overlay">
-                                <blockquote class="depoimento-content">
-                                    <p class="depoimento-text">"Não sei se meu corpo mudou, mas minha energia e forma de cuidar de mim é o melhor investimento."</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="img/img-carrossel3.jpeg" alt="Cliente 3">
+                            <div class="slide-content">
+                                <blockquote>
+                                    <p>"Não foi só meu corpo que mudou. Aprendi a cuidar da minha mente, da minha alimentação e da minha disciplina. Foi o melhor investimento que já fiz!"</p>
                                 </blockquote>
-                            </figcaption>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="img/img-carrossel4.jpeg" alt="Cliente 4" class="carousel-img">
-                            <figcaption class="carousel-overlay">
-                                <blockquote class="depoimento-content">
-                                    <p class="depoimento-text">"O acompanhamento do César mudou completamente minha vida. Hoje me sinto mais forte, confiante e feliz com meu corpo."</p>
-                                </blockquote>
-                            </figcaption>
-                        </li>
-                    </ul>
-                </section>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="slider-nav">
+                        <label for="slide1" class="nav-dot"></label>
+                        <label for="slide2" class="nav-dot"></label>
+                        <label for="slide3" class="nav-dot"></label>
+                    </div>
+                </div>
             </div>
-        </section>
 
         <!-- Planos de Preços -->
         <section id="planos" class="preco">
@@ -253,52 +231,51 @@
                 <header>
                     <h2 class="section-title">Perguntas Frequentes</h2>
                 </header>
-                <dl class="faq-list">
-                    <article class="faq-item">
-                        <dt class="faq-pergunta">
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <input type="checkbox" id="accordion1" class="accordion-input">
+                        <label for="accordion1" class="accordion-label">
                             <span>Os treinos são adaptados para iniciantes?</span>
-                            <span class="faq-arrow" aria-hidden="true">
-                            <i class="fa-solid fa-v"></i>
-                        </span>
-                        </dt>
-                        <dd class="faq-resposta">
+                            <span class="accordion-icon">+</span>
+                        </label>
+                        <div class="accordion-content">
                             <p>Sim. Todo programa é feito de acordo com seu nível atual, respeitando limites e evoluindo com segurança.</p>
-                        </dd>
-                    </article>
-                    <article class="faq-item">
-                        <dt class="faq-pergunta">
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <input type="checkbox" id="accordion2" class="accordion-input">
+                        <label for="accordion2" class="accordion-label">
                             <span>Posso treinar em casa?</span>
-                            <span class="faq-arrow" aria-hidden="true">
-                            <i class="fa-solid fa-v"></i>
-                        </span>
-                        </dt>
-                        <dd class="faq-resposta">
+                            <span class="accordion-icon">+</span>
+                        </label>
+                        <div class="accordion-content">
                             <p>Sim. Os treinos podem ser feitos em casa, com ou sem equipamentos.</p>
-                        </dd>
-                    </article>
-                    <article class="faq-item">
-                        <dt class="faq-pergunta">
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <input type="checkbox" id="accordion3" class="accordion-input">
+                        <label for="accordion3" class="accordion-label">
                             <span>O acompanhamento é individual?</span>
-                            <span class="faq-arrow" aria-hidden="true">
-                            <i class="fa-solid fa-v"></i>
-                        </span>
-                        </dt>
-                        <dd class="faq-resposta">
+                            <span class="accordion-icon">+</span>
+                        </label>
+                        <div class="accordion-content">
                             <p>Sim, cada aluno tem plano e suporte exclusivos.</p>
-                        </dd>
-                    </article>
-                    <article class="faq-item">
-                        <dt class="faq-pergunta">
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <input type="checkbox" id="accordion4" class="accordion-input">
+                        <label for="accordion4" class="accordion-label">
                             <span>Em quanto tempo vejo resultados?</span>
-                            <span class="faq-arrow" aria-hidden="true">
-                            <i class="fa-solid fa-v"></i>
-                        </span>
-                        </dt>
-                        <dd class="faq-resposta">
-                            <p>Isso varia conforme o comprometimento, mas geralmente em 4 a 8 semanas já há mudanças perceptíveis</p>
-                        </dd>
-                    </article>
-                </dl>
+                            <span class="accordion-icon">+</span>
+                        </label>
+                        <div class="accordion-content">
+                            <p>Isso varia conforme o comprometimento, mas geralmente em 4 a 8 semanas já há mudanças perceptíveis.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -362,4 +339,5 @@
 
 
     </footer>
+
 </body>
