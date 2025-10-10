@@ -22,9 +22,10 @@
 }
 
 .footer-logo img{
-    height: 80px;
+    height: 140px;
     margin-bottom: 15px;
-    margin-left: -5px;
+    margin-left: 10px;
+    width: auto;
 }
 
 .footer-logo p{

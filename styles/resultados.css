@@ -181,6 +181,11 @@
     max-width: 800px;
     margin: 0 auto;
 }
+.cta-content a{
+    display: inline-block;
+     text-decoration: none;
+     color: white; 
+}
 
 .cta-section p {
     font-size: 18px;

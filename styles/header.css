@@ -21,12 +21,15 @@ body{
     border-bottom: 2px solid #ff5d18;
 }
 
-.logo{
-    width: 172px;
-    height: 80px;
-    margin-left: 75px;
-    margin-top: 42;
+.logo {
+  width: 172px;
+  height: auto; /* deixa a proporção correta */
+  margin-left: 75px;
+  margin-top: 0; /* remove espaçamento invisível */
+  object-fit: contain;
+  display: block;
 }
+
 
 .nav-center{
     list-style: none;

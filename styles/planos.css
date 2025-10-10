@@ -86,6 +86,11 @@ li{
   border-radius: 20px;
 
 }
+.card-plano-mensal a{
+   display: inline-block;
+     text-decoration: none;
+     color: white; 
+}
 
 .card-plano-mensal span {
   color: #FF5D18;
@@ -136,6 +141,11 @@ li{
   border-radius: 20px;
 
 }
+.card-plano-semestral a{
+  display: inline-block;
+     text-decoration: none;
+     color: white; 
+}
 
 
 
@@ -179,6 +189,8 @@ li{
 }
 
 .card-plano-anual button {
+  display: inline-block; 
+  text-decoration: none;
   color: white;
   background-color: black;
   width: 230px;
@@ -187,3 +199,10 @@ li{
   border-radius: 20px;
 
 }
+  .card-plano-anual a {
+     display: inline-block;
+     text-decoration: none;
+     color: white; 
+  }
+ 
+
